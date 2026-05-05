@@ -1,0 +1,261 @@
+{
+    "sites": [
+        {
+            "site": "e1",
+            "applications": [
+                {
+                    "app": "tnpy",
+                    "instances": 6,
+                    "users": [
+                        {
+                            "user": "u3",
+                            "request_rate": 0.164
+                        }
+                    ]
+                },
+                {
+                    "app": "trans",
+                    "instances": 1,
+                    "users": [
+                        {
+                            "user": "u37",
+                            "request_rate": 0.001
+                        }
+                    ]
+                },
+                {
+                    "app": "matrixp",
+                    "instances": 8,
+                    "users": [
+                        {
+                            "user": "u21",
+                            "request_rate": 0.013
+                        },
+                        {
+                            "user": "u22",
+                            "request_rate": 0.014
+                        },
+                        {
+                            "user": "u23",
+                            "request_rate": 0.015
+                        },
+                        {
+                            "user": "u26",
+                            "request_rate": 0.015
+                        },
+                        {
+                            "user": "u27",
+                            "request_rate": 0.014
+                        },
+                        {
+                            "user": "u29",
+                            "request_rate": 0.014
+                        },
+                        {
+                            "user": "u30",
+                            "request_rate": 0.014
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "site": "e2",
+            "applications": [
+                {
+                    "app": "tnpy",
+                    "instances": 11,
+                    "users": [
+                        {
+                            "user": "u2",
+                            "request_rate": 0.153
+                        },
+                        {
+                            "user": "u7",
+                            "request_rate": 0.069
+                        },
+                        {
+                            "user": "u8",
+                            "request_rate": 0.071
+                        }
+                    ]
+                },
+                {
+                    "app": "pytess",
+                    "instances": 7,
+                    "users": [
+                        {
+                            "user": "u12",
+                            "request_rate": 0.009
+                        },
+                        {
+                            "user": "u17",
+                            "request_rate": 0.007
+                        },
+                        {
+                            "user": "u18",
+                            "request_rate": 0.006
+                        }
+                    ]
+                },
+                {
+                    "app": "matrixp",
+                    "instances": 2,
+                    "users": [
+                        {
+                            "user": "u28",
+                            "request_rate": 0.015
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "site": "e3",
+            "applications": [
+                {
+                    "app": "trans",
+                    "instances": 3,
+                    "users": [
+                        {
+                            "user": "u31",
+                            "request_rate": 0.001
+                        },
+                        {
+                            "user": "u32",
+                            "request_rate": 0.001
+                        },
+                        {
+                            "user": "u33",
+                            "request_rate": 0.001
+                        },
+                        {
+                            "user": "u34",
+                            "request_rate": 0.001
+                        },
+                        {
+                            "user": "u35",
+                            "request_rate": 0.001
+                        },
+                        {
+                            "user": "u36",
+                            "request_rate": 0.001
+                        },
+                        {
+                            "user": "u38",
+                            "request_rate": 0.001
+                        },
+                        {
+                            "user": "u39",
+                            "request_rate": 0.001
+                        },
+                        {
+                            "user": "u40",
+                            "request_rate": 0.001
+                        }
+                    ]
+                },
+                {
+                    "app": "matrixp",
+                    "instances": 3,
+                    "users": [
+                        {
+                            "user": "u24",
+                            "request_rate": 0.015
+                        },
+                        {
+                            "user": "u25",
+                            "request_rate": 0.017
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "site": "e4",
+            "applications": [
+                {
+                    "app": "tnpy",
+                    "instances": 14,
+                    "users": [
+                        {
+                            "user": "u1",
+                            "request_rate": 0.152
+                        },
+                        {
+                            "user": "u4",
+                            "request_rate": 0.165
+                        },
+                        {
+                            "user": "u5",
+                            "request_rate": 0.064
+                        }
+                    ]
+                },
+                {
+                    "app": "pytess",
+                    "instances": 8,
+                    "users": [
+                        {
+                            "user": "u11",
+                            "request_rate": 0.01
+                        },
+                        {
+                            "user": "u14",
+                            "request_rate": 0.007
+                        },
+                        {
+                            "user": "u15",
+                            "request_rate": 0.007
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "site": "e5",
+            "applications": [
+                {
+                    "app": "tnpy",
+                    "instances": 9,
+                    "users": [
+                        {
+                            "user": "u6",
+                            "request_rate": 0.066
+                        },
+                        {
+                            "user": "u9",
+                            "request_rate": 0.072
+                        },
+                        {
+                            "user": "u10",
+                            "request_rate": 0.079
+                        }
+                    ]
+                },
+                {
+                    "app": "pytess",
+                    "instances": 10,
+                    "users": [
+                        {
+                            "user": "u13",
+                            "request_rate": 0.009
+                        },
+                        {
+                            "user": "u16",
+                            "request_rate": 0.008
+                        },
+                        {
+                            "user": "u19",
+                            "request_rate": 0.006
+                        },
+                        {
+                            "user": "u20",
+                            "request_rate": 0.007
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

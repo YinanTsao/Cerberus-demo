@@ -1,0 +1,64 @@
+{
+    "sites": ["e1"],
+    "capacities": {
+        "e1": 10
+    },
+
+    "pricing": {
+      "e1": 3
+  },
+
+
+    "opti_pref": 2,
+  
+    "applications": {
+  
+        "tnpy": {
+          "slots": 1,
+          "users": ["u1"],
+          "request_rates": {
+                  "u1": 0.180
+          },
+          "latency_site_user": {
+            "('e1', 'u1')": 0
+          },
+          "slo": 100,
+          "slt": 100,
+          "service_rate": 0.058,
+          "priority_group": 1
+        },
+  
+  
+        "pytess": {
+          "slots": 2,
+          "users": ["u2"],
+          "request_rates": {
+                  "u2": 0.004
+          },
+          "latency_site_user": {
+            "('e1', 'u2')": 0
+          },
+          "slo": 250,
+          "slt": 500,
+          "service_rate": 0.010,
+          "priority_group": 2
+        },
+  
+  
+        "matrixp": {
+          "slots": 2,
+          "users": ["u3"],
+          "request_rates": {
+                  "u3": 0.014
+          },
+          "latency_site_user": {
+            "('e1', 'u3')": 0
+
+          },
+          "slo": 200,
+          "slt": 400,
+          "service_rate": 0.020,
+          "priority_group": 3
+        }
+    }
+  }

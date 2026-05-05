@@ -1,0 +1,39 @@
+{
+    "sites": [
+        {
+            "site": "e1",
+            "applications": [
+                {
+                    "app": "matrixp",
+                    "instances": 1,
+                    "users": [
+                        {
+                            "user": "u3",
+                            "request_rate": 0.014
+                        }
+                    ]
+                },
+                {
+                    "app": "pytess",
+                    "instances": 2,
+                    "users": [
+                        {
+                            "user": "u2",
+                            "request_rate": 0.004
+                        }
+                    ]
+                },
+                {
+                    "app": "tnpy",
+                    "instances": 3,
+                    "users": [
+                        {
+                            "user": "u1",
+                            "request_rate": 0.08
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
