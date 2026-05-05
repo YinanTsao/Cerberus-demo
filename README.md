@@ -1,8 +1,8 @@
-# CERBERUS — Artifact Repository
+# Cerberus — Artifact Repository
 
 This repository contains the input files and placement plan outputs
 for the scheduling experiments presented in the paper, along with
-the Python implementations of CERBERUS, the eviction baseline, and
+the Python implementations of Cerberus, the eviction baseline, and
 the optimal solver used in the heuristic performance comparison.
 
 > **Note:** This is an anonymous artifact submission for review purposes.
@@ -40,13 +40,13 @@ the optimal solver used in the heuristic performance comparison.
 ### Single-site with graceful degradation (`input/single_site/`)
 Corresponds to Section V-D (RQ2). Input files encode the three-application
 (Thumbnailing at high priority, OCR at medium, MatrixProduct at low priority)
-single-site scenario used to evaluate CERBERUS's graceful degradation
+single-site scenario used to evaluate Cerberus's graceful degradation
 mechanism under increasing request rates and resource scarcity.
 
 ### Multi-site, multi-application (`input/multi_site/`)
 Corresponds to Sections V-E and V-F (RQ3/RQ4/RQ5). Input files encode the
 five-site, four-application scenario (Thumbnailing, OCR, MatrixProduct,
-Translator) used to evaluate CERBERUS's global placement decisions under
+Translator) used to evaluate Cerberus's global placement decisions under
 both `min_slots` and `min_cost` objectives, and the eviction baseline
 comparison under configurations #5 and #7.
 
@@ -59,7 +59,7 @@ comparison under configurations #5 and #7.
 - [Gurobi Optimizer](https://www.gurobi.com) (with a valid licence)
 - `scipy`, `numpy`
 
-**Generate a placement plan with CERBERUS:**
+**Generate a placement plan with Cerberus:**
 ```bash
 python models/Cerberus.py --round 1 --input input/<scenario>/<config>.json
 ```
