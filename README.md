@@ -107,4 +107,4 @@ by the scheduler:
 | Experiment | Input folder | Paper section |
 |---|---|---|
 | Single-site, with graceful degradation | `input/single_site/` | Section V-D |
-| Multi-site, multi-application | `input/multi_site/` | Section V-E and V-F |
+| Multi-site, multi-application | `input/multi_site/` | Section V-E |
